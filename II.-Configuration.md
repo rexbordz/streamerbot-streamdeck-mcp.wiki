@@ -40,7 +40,7 @@ This is where you connect a trigger to a Stream Deck action.
 
    **Value:** There are two options for input here - action title (defined in the Stream Deck Button's `Title` field configuration) or the button `id`
    
-   ### Example   
+   **Example** 
 
    <img width="583" height="288" alt="image" src="https://github.com/user-attachments/assets/0c956ea5-2e20-4cea-91a6-d64880cf1570" />
 
