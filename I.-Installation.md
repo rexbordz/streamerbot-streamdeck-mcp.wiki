@@ -37,6 +37,13 @@ https://www.elgato.com/us/en/explorer/products/stream-deck/sd-mcp-setup/
 
 3. Copy the extracted folder into your **Streamer.bot directory**
 
+After copying, your Streamer.bot folder should have this:
+
+```
+Streamer.bot/
+└── ElgatoMcpBridge/
+    └── start-mcp.bat
+```
 ---
 
 ## 🔧 Step 3: Import Actions into Streamer.bot
