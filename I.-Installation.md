@@ -1,7 +1,5 @@
 Follow these steps to set up the Stream Deck MCP integration with Streamer.bot.
 
----
-
 ## ⚡ Requirements
 
 - Stream Deck **7.4.0 or newer**
@@ -9,8 +7,6 @@ Follow these steps to set up the Stream Deck MCP integration with Streamer.bot.
   https://nodejs.org/
 - Streamer.bot installed
 - Stream Deck application running
-
----
 
 ## 🧩 Step 1: Enable MCP in Stream Deck
 
@@ -20,14 +16,11 @@ This integration relies on MCP (Multi Control Protocol), which must be enabled.
 2. Go to **Settings**
 3. Enable **"Enable MCP Actions"**
 
-
 > [!WARNING]
 > This step is required. The integration will not work if MCP is disabled.
 
 👉 Official MCP setup guide:  
 https://www.elgato.com/us/en/explorer/products/stream-deck/sd-mcp-setup/
-
----
 
 ## 📦 Step 2: Install the Extension
 
@@ -44,7 +37,6 @@ https://www.elgato.com/us/en/explorer/products/stream-deck/sd-mcp-setup/
    └── ElgatoMcpBridge/
        └── start-mcp.bat
    ```
----
 
 ## 🔧 Step 3: Import Actions into Streamer.bot
 
@@ -54,15 +46,11 @@ https://www.elgato.com/us/en/explorer/products/stream-deck/sd-mcp-setup/
 4. Confirm the import
 5. Restart Streamer.bot (or alternatively, do a `Test Trigger` on the newly imported action)
 
----
-
 ## ▶️ Step 4: Start Using It
 
 - Make sure **Stream Deck is running**
 - Make sure your buttons are already set up in Stream Deck MCP Actions page
 - Trigger actions using **Streamer.bot triggers**
-
----
 
 ## ✅ Verification
 
@@ -77,14 +65,10 @@ If nothing happens:
 - Ensure MCP is enabled
 - Ensure Stream Deck is open
 
----
-
 ## ⚠️ Notes
 
 - This integration does not create buttons. It executes existing ones in your Stream Deck MCP Actions Page  
 - Some plugin actions may behave differently depending on MCP support  
-
----
 
 ## ➡️ Next Step
 
