@@ -1,7 +1,5 @@
 This page explains how to connect Streamer.bot triggers to your Stream Deck actions.
 
----
-
 ## 🧠 Overview
 
 This integration works by letting Streamer.bot trigger existing Stream Deck actions via MCP.
@@ -11,8 +9,6 @@ Instead of creating actions inside Streamer.bot, you:
 1. Set up your buttons in Stream Deck  
 2. Use Streamer.bot triggers  
 3. Reference the Stream Deck action you want to execute  
-
----
 
 ## 🎯 Step 1: Prepare Your Stream Deck Buttons
 
@@ -25,8 +21,6 @@ Before configuring anything in Streamer.bot:
 
 > [!WARNING]
 > Only existing buttons in **MCP Actions** page can be triggered.
-
----
 
 ## 🔗 Step 2: Configure in Streamer.bot
 
@@ -60,8 +54,6 @@ This is where you connect a trigger to a Stream Deck action.
 
 > (You will define how the button is identified here — e.g., by name, ID, etc.)
 
----
-
 ## 🧩 How Actions Are Identified
 
 Stream Deck actions are identied through the button `title` or `id` and here's the safest way to get both
@@ -84,8 +76,6 @@ Stream Deck actions are identied through the button `title` or `id` and here's t
 > [!NOTE]
 > If you didn't set a title for a button, it will fall back in this format - {`pluginId`} {`action.name`}_{`index`} (e.g. `[SD] bot.streamer.streamdeck Action_1`) which is supplied by the payload.
 
----
-
 ## 🧪 Example
 
 **Goal:** Toggle Voice Focus through Voice Commands
@@ -94,15 +84,12 @@ Stream Deck actions are identied through the button `title` or `id` and here's t
 
 With this configuration, I can toggle the `Voice Focus` button on my Stream Deck through this Voice Control trigger.
 
----
-
 ## 🔄️ How to Refresh the Action List
 
 Everytime you add/change the buttons on your MCP Actions page, you should also refresh the action list in the `Global Variables` page. To do so, you can create a Streamer.bot action and tie it to the `RefreshExecutableActions` method. You can then run this by either testing the trigger or setting any triggers that you desire.
 
 <img width="1104" height="651" alt="image" src="https://github.com/user-attachments/assets/c667e998-678b-4ac3-81e2-708c445bcc77" />
 
----
 
 ## ➡️ Next Step
 
