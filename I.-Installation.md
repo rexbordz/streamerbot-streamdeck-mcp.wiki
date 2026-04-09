@@ -31,19 +31,19 @@ https://www.elgato.com/us/en/explorer/products/stream-deck/sd-mcp-setup/
 
 ## 📦 Step 2: Install the Extension
 
-1. Download the extension (ZIP file)
+1. Download the latest zip [here](https://github.com/rexbordz/streamerbot-streamdeck-mcp/releases/)
 
 2. Extract the contents
 
 3. Copy the extracted folder into your **Streamer.bot directory**
 
-After copying, your Streamer.bot folder should have this:
+   After copying, your Streamer.bot folder should have this:
 
-```
-Streamer.bot/
-└── ElgatoMcpBridge/
-    └── start-mcp.bat
-```
+   ```
+   Streamer.bot/
+   └── ElgatoMcpBridge/
+       └── start-mcp.bat
+   ```
 ---
 
 ## 🔧 Step 3: Import Actions into Streamer.bot
