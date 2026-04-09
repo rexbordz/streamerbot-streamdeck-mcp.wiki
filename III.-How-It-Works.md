@@ -155,4 +155,4 @@ This creates a flexible bridge between both systems, including support for plugi
 
 If something isn’t working as expected:
 
-👉 [Troubleshooting](https://github.com/rexbordz/streamerbot-streamdeck-mcp/wiki/IIV.-Troubleshooting)
+👉 [Troubleshooting](https://github.com/rexbordz/streamerbot-streamdeck-mcp/wiki/IV.-Troubleshooting)
