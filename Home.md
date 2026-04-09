@@ -14,23 +14,13 @@ This extension allows Streamer.bot to execute Stream Deck actions by leveraging 
 
 ---
 
-## ⚡ Requirement (Important)
+## ⚡ Requirements
 
-This project **requires Stream Deck 7.4.0 or newer**.
+- **Stream Deck 7.4.0+** (MCP required)
+- **Node.js** (required for MCP integrations)
 
-It is built on top of Elgato’s **MCP (Multi Control Protocol)**, which introduces a system for:
-
-- Retrieving executable actions from Stream Deck  
-- Executing actions programmatically via its local server  
-
-This extension relies entirely on MCP and communicates with Stream Deck through that server layer.
-
-Additionally, **[Node.js](https://nodejs.org/) is required**, as recommended by Elgato for MCP-based integrations.
-
-👉 Learn more about MCP setup:  
+👉 MCP setup guide:  
 https://www.elgato.com/us/en/explorer/products/stream-deck/sd-mcp-setup/
-
-If you are on an older version of Stream Deck or do not have Node.js installed, this will **not work**.
 
 ---
 
@@ -56,10 +46,9 @@ Instead of being limited to Streamer.bot’s built-in actions:
 ## 📚 Documentation
 
 - [Installation](https://github.com/rexbordz/streamerbot-streamdeck-mcp/wiki/I.-Installation)
-- [How It Works](link)
-- [Configuration](link)
-- [Examples](link)
-- [Troubleshooting](link)
+- [Configuration](https://github.com/rexbordz/streamerbot-streamdeck-mcp/wiki/II.-Configuration)
+- [How It Works](https://github.com/rexbordz/streamerbot-streamdeck-mcp/wiki/III.-How-It-Works)
+- [Troubleshooting](https://github.com/rexbordz/streamerbot-streamdeck-mcp/wiki/IV.-Troubleshooting)
 
 ---
 
@@ -91,4 +80,6 @@ Use at your own discretion.
 ## 🔧 Status
 
 Active development — improvements and refinements ongoing.
+
+
 
