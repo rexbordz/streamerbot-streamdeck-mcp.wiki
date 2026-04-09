@@ -7,7 +7,7 @@ Try this:
 1. Confirm that http://localhost:9090/health returns a healthy result when you manually start an MCP Server by entering this line in command prompt:
 
    ```npx -y @elgato/mcp-server@latest --http```
-2. Run `start-mcp.bat` manually. This can be found in `[Streamer.bot root]/ElgatoMcpServer.
+2. Run `start-mcp.bat` manually. This can be found in `[Streamer.bot root]/ElgatoMcpServer`.
 3. If Windows shows a permission or security prompt, allow it
 4. Disable any option that forces Windows to ask every time, if appropriate
 5. Try again from Streamer.bot
