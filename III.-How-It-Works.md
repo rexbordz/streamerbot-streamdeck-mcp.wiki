@@ -2,8 +2,6 @@ This integration connects Streamer.bot to Stream Deck using Elgato’s **MCP (Mu
 
 It allows Streamer.bot triggers to execute Stream Deck actions, including plugin actions, by resolving a provided input (`actionInput`) into a valid MCP action and executing it through Stream Deck’s local server.
 
----
-
 ## 🔄 Flow Overview
 
 Streamer.bot Trigger  
@@ -12,8 +10,6 @@ Streamer.bot Trigger
 → MCP lookup  
 → Stream Deck  
 → Action executes  
-
----
 
 ## 🧠 What’s Happening
 
@@ -41,8 +37,6 @@ Streamer.bot Trigger
 6. **Stream Deck executes the action**  
    The corresponding button is triggered — including supported plugin actions.
 
----
-
 ## 🧩 Action Resolution Logic
 
 The system determines which button to execute using the `actionInput`.
@@ -59,9 +53,6 @@ Find MCP Action
 Execute via MCP
 ```
 
-
----
-
 ## 🗂️ Where Actions Come From
 
 All executable actions come from Stream Deck’s **MCP Actions page**.
@@ -70,8 +61,6 @@ These are:
 
 - Synced into Streamer.bot as **Global Variables** (prefixed with `[SD]`)
 - Refreshed using the `RefreshExecutableActions` method
-
----
 
 ## 🔌 Plugin Support
 
@@ -82,8 +71,6 @@ Because MCP exposes executable actions:
 
 > [!NOTE]  
 > Behavior depends on how each plugin supports MCP.
-
----
 
 ## 🔄 Action List Sync
 
@@ -99,8 +86,6 @@ This is done via:
 Without refreshing:
 - New buttons may not be available
 - Old mappings may become outdated
-
----
 
 ## 📦 MCP Action Payload Example
 
@@ -135,8 +120,6 @@ This is the data used to:
 - MCP must be enabled  
 - Some actions may depend on plugin or system state  
 
----
-
 ## 🧭 Summary
 
 This integration works by:
@@ -146,8 +129,6 @@ This integration works by:
 - Resolving a simple input (`actionInput`) into a real button action  
 
 This creates a flexible bridge between both systems, including support for plugin-based workflows.
-
----
 
 ## ➡️ Need Help?
 
