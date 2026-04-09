@@ -53,7 +53,7 @@ This is where you connect a trigger to a Stream Deck action.
 
    **Methods:** `ExecuteMcpAction`
 
-   ### Example  
+   **Example ** 
 
    <img width="600" height="331" alt="image" src="https://github.com/user-attachments/assets/d8a097db-8ade-4857-9d4d-d56b5bf966c8" />
   
