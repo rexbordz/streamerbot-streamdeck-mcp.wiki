@@ -13,7 +13,7 @@
 ## My button is not found
 
 - Ensure the button exists in the MCP Actions page
-- Refresh the action list
+- Refresh the action list via `RefreshExecutableActions`
 - Verify the Title or ID is correct
 
 ---
@@ -30,3 +30,11 @@
 
 - Run `RefreshExecutableActions`
 - Check Global Variables for new `[SD]` entries
+
+---
+
+## Support
+
+If you have issues that weren't addressed here, you can report them through the following:
+* Open a support forum in my [Discord channel](https://discord.gg/YwQt2DS4NG)
+* Opening an issue in the [Issues page](https://github.com/rexbordz/streamerbot-streamdeck-mcp/issues)
