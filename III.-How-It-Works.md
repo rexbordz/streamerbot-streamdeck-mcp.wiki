@@ -1,5 +1,3 @@
-# How It Works
-
 This integration connects Streamer.bot to Stream Deck using Elgato’s **MCP (Multi Control Protocol)**.
 
 It allows Streamer.bot triggers to execute Stream Deck actions, including plugin actions, by resolving a provided input (`actionInput`) into a valid MCP action and executing it through Stream Deck’s local server.
