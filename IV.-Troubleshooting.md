@@ -8,15 +8,11 @@
 - Check that `actionInput` matches a valid Title or ID
 - Refresh actions using `RefreshExecutableActions`
 
----
-
 ## My button is not found
 
 - Ensure the button exists in the MCP Actions page
 - Refresh the action list via `RefreshExecutableActions`
 - Verify the Title or ID is correct
-
----
 
 ## Plugin action doesn’t work
 
@@ -24,14 +20,10 @@
 - Try triggering the button manually in Stream Deck
 - Check if the plugin requires focus or specific conditions
 
----
-
 ## New buttons are not showing
 
 - Run `RefreshExecutableActions`
 - Check Global Variables for new `[SD]` entries
-
----
 
 ## Support
 
