@@ -52,6 +52,7 @@ https://www.elgato.com/us/en/explorer/products/stream-deck/sd-mcp-setup/
 2. Go to **Import**
 3. Get the latest import code [here](https://github.com/rexbordz/streamerbot-streamdeck-mcp/blob/main/import.sb)
 4. Confirm the import
+5. Restart Streamer.bot (or alternatively, do a `Test Trigger` on the newly imported action)
 
 ---
 
