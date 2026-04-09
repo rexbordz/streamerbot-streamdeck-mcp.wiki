@@ -52,14 +52,6 @@ Instead of being limited to Streamer.bot’s built-in actions:
 - Access functionality not natively available in Streamer.bot  
 - Build advanced cross-tool automation pipelines  
 
-
-## ℹ️ Notes
-
-- Stream Deck must be running
-- Actions must already exist in your Stream Deck MCP Page
-- Requires Stream Deck 7.4.0+ with MCP support
-
-
 ## ⚠️ Disclaimer
 
 This project is **not affiliated with, endorsed by, or supported by** Streamer.bot or Elgato Stream Deck.
