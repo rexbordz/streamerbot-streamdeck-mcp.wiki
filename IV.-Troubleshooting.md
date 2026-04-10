@@ -44,5 +44,5 @@ If the batch file is blocked, Streamer.bot may fail silently because it cannot c
 ## Support
 
 If you have issues that weren't addressed here, you can report them through the following:
-* Open a support forum in my [Discord channel](https://discord.gg/YwQt2DS4NG)
+* Open a support forum in my [Discord Server](https://discord.gg/cgufFBJKY7)
 * Opening an issue in the [Issues page](https://github.com/rexbordz/streamerbot-streamdeck-mcp/issues)
