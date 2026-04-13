@@ -22,23 +22,7 @@ This integration relies on MCP (Multi Control Protocol), which must be enabled.
 👉 Official MCP setup guide:  
 https://www.elgato.com/us/en/explorer/products/stream-deck/sd-mcp-setup/
 
-## Step 2: Install the Extension
-
-1. Download the latest zip [here](https://github.com/rexbordz/streamerbot-streamdeck-mcp/releases/)
-
-2. Extract the contents
-
-3. Copy the extracted folder into your **Streamer.bot directory**
-
-   After copying, your Streamer.bot folder should have this:
-
-   ```
-   Streamer.bot/
-   └── ElgatoMcpBridge/
-       └── start-mcp.bat
-   ```
-
-## Step 3: Import Actions into Streamer.bot
+## Step 2: Import Actions into Streamer.bot
 
 1. Open **Streamer.bot**
 2. Go to **Import**
@@ -46,7 +30,7 @@ https://www.elgato.com/us/en/explorer/products/stream-deck/sd-mcp-setup/
 4. Confirm the import
 5. Restart Streamer.bot (or alternatively, do a `Test Trigger` on the newly imported action)
 
-## Step 4: Start Using It
+## Step 3: Start Using It
 
 - Make sure **Stream Deck is running**
 - Make sure your buttons are already set up in Stream Deck MCP Actions page
