@@ -56,7 +56,7 @@ This is where you connect a trigger to a Stream Deck action.
 
 ## How Actions Are Identified
 
-Stream Deck actions are identied through the button `title` or `id` and here's the safest way to get both
+Stream Deck actions are identfied through the button `title` or `id` and here's the safest way to get both
 
 ### Title
 
@@ -86,7 +86,7 @@ With this configuration, I can toggle the `Voice Focus` button on my Stream Deck
 
 ## How to Refresh the Action List
 
-Everytime you add/change the buttons on your MCP Actions page, you should also refresh the action list in the `Global Variables` page. To do so, you can create a Streamer.bot action and tie it to the `RefreshExecutableActions` method. You can then run this by either testing the trigger or setting any triggers that you desire.
+Everytime you add/change the buttons on your MCP Actions page, you need refresh the action list in the `Global Variables` page. To do so, you can create a Streamer.bot action and add a `RefreshExecutableActions` Execute Method there. You can then run this by either testing the trigger or setting any triggers that you desire.
 
 <img width="1104" height="651" alt="image" src="https://github.com/user-attachments/assets/c667e998-678b-4ac3-81e2-708c445bcc77" />
 
