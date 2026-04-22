@@ -39,7 +39,7 @@ This is where you connect a trigger to a Stream Deck action.
    <img width="583" height="288" alt="image" src="https://github.com/user-attachments/assets/0c956ea5-2e20-4cea-91a6-d64880cf1570" />
 
 
-   > ℹ️ **INFO:** Learn more about [How Actions Are Identified](https://github.com/rexbordz/streamerbot-streamdeck-mcp/wiki/II.-Configuration#-how-actions-are-identified) 
+   > ℹ️ **INFO:** Learn more about [How Actions Are Identified](https://github.com/rexbordz/streamerbot-streamdeck-mcp/wiki/II.-Configuration#how-actions-are-identified) 
 
 4. Add a Execute C# Method and set the following
 
