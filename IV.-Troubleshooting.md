@@ -7,12 +7,11 @@ Try this:
 1. Confirm that http://localhost:9090/health returns a healthy result when you manually start an MCP Server by entering this line in command prompt:
 
    ```npx -y @elgato/mcp-server@latest --http```
-2. Run `start-mcp.bat` manually. This can be found in `[Streamer.bot root]/ElgatoMcpServer`.
-3. If Windows shows a permission or security prompt, allow it
-4. Disable any option that forces Windows to ask every time, if appropriate
-5. Try again from Streamer.bot
+2. If Windows shows a permission or security prompt, allow it
+3. Disable any option that forces Windows to ask every time, if appropriate
+4. Try again from Streamer.bot
 
-If the batch file is blocked, Streamer.bot may fail silently because it cannot complete the prompt interaction.
+If the script execution is blocked, Streamer.bot may fail silently because it cannot launch the script in the background.
 
 ## Nothing happens when I trigger an action
 
