@@ -1,6 +1,6 @@
 ## Localhost refused connection / MCP server won't start
 
-If the MCP server does not start and you see `localhost refused connection` error when accessing http://localhost:9090/health, Windows may be blocking the batch file.
+If the MCP server does not start and you see `localhost refused connection` error when accessing http://localhost:9090/health, Windows may be blocking the server script execution.
 
 Try this:
 
