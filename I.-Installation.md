@@ -5,6 +5,7 @@ Follow these steps to set up the Stream Deck MCP integration with Streamer.bot.
 - Stream Deck **7.4.0 or newer**
 - Node.js installed. Elgato recommends the LTS version  
   https://nodejs.org/
+- [rexbordzUI](https://github.com/rexbordz/rexbordzUI/releases/tag/v1.0.0) (Optional but highly recommended for Update Notifications)
 - Streamer.bot installed
 - Stream Deck application running
 
